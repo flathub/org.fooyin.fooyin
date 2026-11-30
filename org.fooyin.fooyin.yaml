@@ -47,8 +47,8 @@ modules:
     sources:
       - type: git
         url: https://github.com/libgme/game-music-emu.git
-        tag: 0.6.5
-        commit: 9e23d10f9fd2a6a2f33b10912dd8dc7153258995
+        tag: 0.6.6
+        commit: e5088858f504c200a65b798fa9553dabff089458
         x-checker-data:
           type: git
           tag-pattern: ^([\d.]+)$
