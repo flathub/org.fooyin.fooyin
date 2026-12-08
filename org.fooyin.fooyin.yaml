@@ -101,8 +101,8 @@ modules:
     sources:
       - type: git
         url: https://github.com/fooyin/fooyin.git
-        tag: v0.15.1
-        commit: 830d6f6bf49209b9eb02e99d5aeca369f94e05f4
+        tag: v0.16.0
+        commit: 799cf7746aee7ae3f19e609aa6135fc5b3346f98
         x-checker-data:
           type: git
           tag-pattern: v([\d.]+)
